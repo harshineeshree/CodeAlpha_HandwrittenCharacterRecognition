@@ -85,7 +85,7 @@ CodeAlpha_HandwrittenCharacterRecognition/
 
 ## Author
 
-Harshinee Shree G , AI & DS 
+Harshinee Shree G , AI & DS Undergraduate
 
 ## Internship
 
